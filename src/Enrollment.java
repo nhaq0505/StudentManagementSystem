@@ -16,7 +16,7 @@ public class Enrollment {
         setEnrollmentDate(enrollmentDate);
         setStatus(status);
         setGrade(grade);
-        // ... existing code ...
+
         this.credits = 0; // mặc định nếu không truyền, có thể đặt sau bằng setCredits
     }
 
